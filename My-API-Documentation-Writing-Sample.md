@@ -12,4 +12,11 @@ This is the technical writing portfolio of Binita Sahai.
 ***
 **Requests and Responses of the Stripe API**
 ***
+what are the requests you can see... what do you expect as a response...
+
+****Functionality****
+
+
+
+
 
